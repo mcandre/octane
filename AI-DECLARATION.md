@@ -1,10 +1,10 @@
 ---
 version: "0.1.1"
-level: "none"
+level: "hint"
 ---
 
 This format is based on [AI-DECLARATION.md](https://ai-declaration.md/en/0.1.1).
 
 ## Notes
 
-- Human powered
+- [Gemini](https://share.gemini.google/RW14diPsUnNx), blind artist

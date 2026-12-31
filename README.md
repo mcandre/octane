@@ -1,6 +1,6 @@
 # octane: MIDI transformer
 
-[![man page](https://badgen.net/static/man/page/yellow?icon=readthedocs)](https://mcandre.github.io/octane/mandoc/octane.html) [![API Docs](https://badgen.net/static/docs/API/007d9c?icon=go)](https://pkg.go.dev/github.com/mcandre/octane) [![License](https://badgen.net/static/license/BSD/ab2b29?icon=freebsd)](LICENSE.md) [![AI](https://badgen.net/static/人/NO%20AI?color=aa4a44)](AI-DECLARATION.md)
+[![man page](https://badgen.net/static/man/page/yellow?icon=readthedocs)](https://mcandre.github.io/octane/mandoc/octane.html) [![API Docs](https://badgen.net/static/docs/API/007d9c?icon=go)](https://pkg.go.dev/github.com/mcandre/octane) [![License](https://badgen.net/static/license/BSD/ab2b29?icon=freebsd)](LICENSE.md) [![AI](https://badgen.net/static/ai/Gemini|hint?color=886fbf&icon=google-gemini)](AI-DECLARATION.md)
 
 # DOWNLOAD
 
