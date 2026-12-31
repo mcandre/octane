@@ -12,10 +12,16 @@ For advanced operations, such as linting, we further supplement with some softwa
 * [Docker](https://www.docker.com/)
 * [Go](https://go.dev/)
 * [make](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/make.html)
-* [Rust](https://rust-lang.org/)
-* FreeBSD users require enabling the `snd_uaudio` driver
-* Linux distros require an [ALSA](https://www.alsa-project.org/wiki/Main_Page) driver
+* [mandoc](https://mandoc.bsd.lv/)
 * Provision additional dev tools with `make`
+
+## FreeBSD
+
+* Enable `snd_uaudio` driver
+
+## Linux
+
+* [ALSA](https://www.alsa-project.org/wiki/Main_Page)
 
 ## Recommended
 
@@ -35,6 +41,12 @@ We automate engineering tasks.
 
 ```sh
 mage
+```
+
+## Mandoc
+
+```sh
+mage mandoc
 ```
 
 ## Install
@@ -65,46 +77,4 @@ mage lint
 
 ```sh
 mage test
-```
-
-## Build Images
-
-```sh
-mage dockerBuild
-```
-
-## Test Push Images
-
-```sh
-mage dockerTest
-```
-
-## Push Images
-
-```sh
-mage dockerPush
-```
-
-## Crosscompile Binaries
-
-```sh
-mage xgo
-```
-
-## Package Binaries
-
-```sh
-mage package
-```
-
-## Upload Packages
-
-```sh
-mage upload
-```
-
-## Clean Workspace
-
-```sh
-mage clean
 ```

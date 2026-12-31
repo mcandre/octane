@@ -1,0 +1,74 @@
+.Dd December 30, 2026
+.Dt octane 1
+.Os
+.Sh NAME
+.Nm octane
+.Nd MIDI transformer
+.Sh SYNOPSIS
+.Nm
+[OPTIONS]
+.Sh DESCRIPTION
+.Nm
+octane assists MIDI device connectivity, by transforming MIDI streams.
+.Sh OPTIONS
+.Fl help
+.Pp
+Show usage menu.
+.Pp
+.Fl in Ar <name>[,<name>[,...]]
+.Pp
+Select MIDI IN devices.
+Names vary by hardware configuration.
+.Pp
+.Fl list
+.Pp
+List available MIDI devices.
+.Pp
+.Fl out Ar <name>[,<name>[,...]]
+.Pp
+Select MIDI OUT devices.
+Names vary by hardware configuration.
+.Pp
+.Fl transposeNote Ar <n>
+.Pp
+Offset note by
+.Li n
+MIDI pitches.
+.Pp
+.TS
+tab(:);
+rb lb
+r l.
+n:offset
+=
+n<0:-n
+0:0
+n>0:+n
+.TE
+.Pp
+.Fl version
+.Pp
+Show version banner.
+.Sh EXAMPLES
+.Bd -literal
+% octane -list
+MIDI IN devices:
+
+* mio:mio MIDI 1 24:0
+
+MIDI OUT devices:
+
+* mio:mio MIDI 1 24:0
+
+% octane -in "mio:mio MIDI 1 24:0" -out "mio:mio MIDI 1 24:0" -transposeNote -48
+.Ed
+.Sh EXIT STATUS
+.Xr style(9)
+.Sh BUGS
+.Lk https://github.com/mcandre/octane/issues "GitHub Issues"
+.Sh AUTHORS
+Andrew Pennebaker <n4jm4@pm.me>
+.Sh WWW
+.Lk https://mcandre.github.io/octane/ "Homepage"
+.Pp
+.Lk https://pkg.go.dev/github.com/mcandre/octane "API Docs"
